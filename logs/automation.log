@@ -1,0 +1,13 @@
+15:24:48.523 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT************
+15:24:52.130 [main] INFO  testCases.TC003_LoginDDT - ******Finished**************
+15:24:52.139 [main] INFO  testCases.TC003_LoginDDT - ****Starting TC003_LoginDDT************
+15:25:04.406 [main] INFO  testCases.TC003_LoginDDT - ******Finished**************
+17:06:53.451 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest*******
+17:06:53.491 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+17:06:55.946 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest*******
+17:06:57.625 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Registration Link
+17:06:58.868 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest*******
+17:06:59.875 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating expected Message
+17:06:59.949 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Registration Link
+17:06:59.982 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Test Case completed
+17:07:00.339 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - Test failed
